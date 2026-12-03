@@ -2,7 +2,7 @@ import sys
 import time
 
 
-REPEATING_TIME = 500_000
+REPEATING_TIME = 500_000_00
 
 
 def main():
